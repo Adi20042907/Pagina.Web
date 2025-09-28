@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tipos de Café</title>
+</head>
+<body>
+  <h1>Explorando los tipos de café ☕</h1>
+  <ul>
+    <li><strong>Americano:</strong> Café espresso con agua caliente.</li>
+    <li><strong>Capuchino:</strong> Espresso con leche vaporizada y espuma.</li>
+    <li><strong>Latte:</strong> Café con mucha leche, suave y cremoso.</li>
+    <li><strong>Affogato:</strong> Helado bañado en espresso caliente.</li>
+    <li><strong>Mocha:</strong> Café con leche y chocolate.</li>
+  </ul>
+</body>
+</html>
